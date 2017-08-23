@@ -29,7 +29,13 @@ Ação: DELETE<br>
 Path: /1<br>
 Obs.: Passar na URL o ID do registro a ser deletado. Ex.: http://abacate.herokuapp.com/app/marcas/2<br>
 <b> Buscar um registro pelo ID:</b><br>
-
+Ação: GET<br>
+Path: /3<br>
+Obs.: Passar na URL o ID do registro a ser buscado. Ex.: http://abacate.herokuapp.com/app/marcas/2<br>
+<b> Buscar todos os registros:</b><br>
+Ação: GET<br>
+Path: /<br>
+Obs.: Exemplo: http://abacate.herokuapp.com/app/marcas
 
 
 
