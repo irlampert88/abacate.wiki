@@ -11,8 +11,10 @@ Fachadas disponíveis:
 
 Todos os End-Points segue padrão RESTful para ações. <br>
 O Json a ser passado (quando necessário), segue mesma estrutura definida no modelo ER.
-<br>
+<br><br>
 Segue exemplo da entidade Marca. (O exemplo se aplica para todas as demais entidades)
-Criar novo Registro:
+<br>Host: http://abacate.herokuapp.com/app/marcas
+
+=head2 Criar novo Registro:
 
 
