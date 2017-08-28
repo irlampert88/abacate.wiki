@@ -24,28 +24,28 @@ O Json a ser passado (quando necessário), segue mesma estrutura definida no mod
 Segue exemplo da entidade Marca. (O exemplo se aplica para todas as demais entidades)
 <br>Host: http://abacate.herokuapp.com/app/marcas
 
-<b>Criar novo registro:</b><br>
+<b><h2> Criar novo registro:</h2></b><br>
 Ação: POST<br>
 Body: {"descricao":"MARCA 3"}
 <br>
-<b> Alterar um registro:</b><br>
+<b> <h2>Alterar um registro:</h2></b><br>
 Ação: PATCH<br>
 Body: {"id":1,"descricao":"NOVO_NOME_DA_MARCA"} <br>
 Obs.: O id deve ser o ID do registro a ser alterado.
 <br>
-<b> Deletar um registro:</b><br>
+<b> <h2>Deletar um registro:</h2></b><br>
 Ação: DELETE<br>
 Path: /1<br>
 Obs.: Passar na URL o ID do registro a ser deletado. Ex.: http://abacate.herokuapp.com/app/marcas/2<br>
-<b> Buscar um registro pelo ID:</b><br>
+<b> <h2>Buscar um registro pelo ID:</h2></b><br>
 Ação: GET<br>
 Path: /3<br>
 Obs.: Passar na URL o ID do registro a ser buscado. Ex.: http://abacate.herokuapp.com/app/marcas/2<br>
-<b> Buscar todos os registros:</b><br>
+<b> <h2>Buscar todos os registros:</h2></b><br>
 Ação: GET<br>
 Path: /<br>
 Obs.: Exemplo: http://abacate.herokuapp.com/app/marcas<br>
-<b> Visualizar a estrutura do Objeto:</b><br>
+<b> <h2>Visualizar a estrutura do Objeto:</h2></b><br>
 Ação: GET<br>
 Path: /estrutura<br>
 Ex.: http://abacate.herokuapp.com/app/marcas/estrutura
