@@ -13,6 +13,10 @@ Fachadas disponíveis:
 * /situacao
 * /tipos_servicos
 * /tipos_solicitacoes
+* /racks
+* /pontos
+* /solicitacoes
+* /locais
 
 Todos os End-Points segue padrão RESTful para ações. <br>
 O Json a ser passado (quando necessário), segue mesma estrutura definida no modelo ER.
