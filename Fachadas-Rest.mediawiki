@@ -44,7 +44,11 @@ Obs.: Passar na URL o ID do registro a ser buscado. Ex.: http://abacate.herokuap
 <b> Buscar todos os registros:</b><br>
 Ação: GET<br>
 Path: /<br>
-Obs.: Exemplo: http://abacate.herokuapp.com/app/marcas
+Obs.: Exemplo: http://abacate.herokuapp.com/app/marcas<br>
+<b> Visualizar a estrutura do Objeto:</b><br>
+Ação: GET<br>
+Path: /estrutura<br>
+Ex.: http://abacate.herokuapp.com/app/marcas/estrutura
 
 
 
