@@ -49,6 +49,16 @@ Obs.: Exemplo: http://abacate.herokuapp.com/app/marcas<br>
 Ação: GET<br>
 Path: /estrutura<br>
 Ex.: http://abacate.herokuapp.com/app/marcas/estrutura
+<br><b> <h2>Pesquisar uma entidade com base em exemplo:</h2></b>
+Ação: POST<br>
+Path: /pesquisarUmPeloExemplo<br>
+Body: JSON_COM_ATRIBUTOS_QUE_DESEJA_PESQUISAR ex.: {"descricao": "ABC"} <br>
+Ex.: http://abacate.herokuapp.com/app/marcas/pesquisarUmPeloExemplo
+<br><b> <h2>Pesquisar lista de entidades com base em exemplo:</h2></b>
+Ação: POST<br>
+Path: /pesquisarPeloExemplo<br>
+Body: JSON_COM_ATRIBUTOS_QUE_DESEJA_PESQUISAR ex.: {"descricao": "ABC"} <br>
+Ex.: http://abacate.herokuapp.com/app/marcas/pesquisarPeloExemplo
 
 
 
