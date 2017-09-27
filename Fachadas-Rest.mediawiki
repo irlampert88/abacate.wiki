@@ -49,8 +49,7 @@ Atributos: <br>
   * quantidade: quantidade de registros para retornar<br>
   * atributoOrdenado: nome do atributo que deve ser ordenado. (campo não obrigatório) (nome deve ser conforme json) <br>
   * ordem: define a ordenação do atributo (asc ou desc) (campo não obrigatório)<br>
-Obs.: Exemplo: http://abacate.herokuapp.com/app/marcas<br>
-
+Obs.: Exemplo: http://abacate.herokuapp.com/app/marcas?pagina=0&quantidade=20&atributoOrdenado=descricao&ordem=asc<br>
 <br><b> <h2>Pesquisar lista de entidades com base em exemplo:</h2></b>
 Ação: POST<br>
 Path: /pesquisar?pagina=0&quantidade=20&atributoOrdenado=descricao&ordem=asc<br>
@@ -60,8 +59,7 @@ Atributos: <br>
   * atributoOrdenado: nome do atributo que deve ser ordenado. (campo não obrigatório) (nome deve ser conforme json) <br>
   * ordem: define a ordenação do atributo (asc ou desc) (campo não obrigatório)<br>
 Body: JSON_COM_ATRIBUTOS_QUE_DESEJA_PESQUISAR ex.: {"descricao": "ABC"} <br>
-Ex.: http://abacate.herokuapp.com/app/marcas/pesquisar
-
+Ex.: http://abacate.herokuapp.com/app/marcas/pesquisar?pagina=0&quantidade=20&atributoOrdenado=descricao&ordem=asc
 <br><b> <h2>Visualizar a estrutura do Objeto:</h2></b>
 Ação: GET<br>
 Path: /estrutura<br>
