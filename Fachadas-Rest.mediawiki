@@ -43,17 +43,27 @@ Path: /3<br>
 Obs.: Passar na URL o ID do registro a ser buscado. Ex.: http://abacate.herokuapp.com/app/marcas/2<br>
 <br><b> <h2>Buscar todos os registros:</h2></b>
 Ação: GET<br>
-Path: /<br>
+Path: /?pagina=0&quantidade=20&atributoOrdenado=descricao&ordem=asc<br>
+Atributos: <br>
+  * pagina: índice da página (0 como 1º)<br>
+  * quantidade: quantidade de registros para retornar<br>
+  * atributoOrdenado: nome do atributo que deve ser ordenado. (campo não obrigatório) (nome deve ser conforme json) <br>
+  * ordem: define a ordenação do atributo (asc ou desc) (campo não obrigatório)<br>
 Obs.: Exemplo: http://abacate.herokuapp.com/app/marcas<br>
+
+<br><b> <h2>Pesquisar lista de entidades com base em exemplo:</h2></b>
+Ação: POST<br>
+Path: /pesquisar?pagina=0&quantidade=20&atributoOrdenado=descricao&ordem=asc<br>
+Atributos: <br>
+  * pagina: índice da página (0 como 1º)<br>
+  * quantidade: quantidade de registros para retornar<br>
+  * atributoOrdenado: nome do atributo que deve ser ordenado. (campo não obrigatório) (nome deve ser conforme json) <br>
+  * ordem: define a ordenação do atributo (asc ou desc) (campo não obrigatório)<br>
+Body: JSON_COM_ATRIBUTOS_QUE_DESEJA_PESQUISAR ex.: {"descricao": "ABC"} <br>
+Ex.: http://abacate.herokuapp.com/app/marcas/pesquisar
+
 <br><b> <h2>Visualizar a estrutura do Objeto:</h2></b>
 Ação: GET<br>
 Path: /estrutura<br>
 Ex.: http://abacate.herokuapp.com/app/marcas/estrutura
-<br><b> <h2>Pesquisar lista de entidades com base em exemplo:</h2></b>
-Ação: POST<br>
-Path: /pesquisar<br>
-Body: JSON_COM_ATRIBUTOS_QUE_DESEJA_PESQUISAR ex.: {"descricao": "ABC"} <br>
-Ex.: http://abacate.herokuapp.com/app/marcas/pesquisar
-
-
 
