@@ -67,7 +67,7 @@ Ex.: http://abacate.herokuapp.com/app/marcas/estrutura<br>
 
 <br><b> <h2>Download PDF - Lista de Registros:</h2></b>
 Ação: GET<br>
-Path: http://localhost:8080/app/pdf<br>
+Path: ~host/app/pdf<br>
 Atributos:<br>
   * entidade: Nome da Entidade que será impressa<br>
   * obj: Objeto (Json codificado em Base64) com os atributos para impressão. Estrutura:<br>
@@ -78,6 +78,6 @@ Atributos:<br>
     * atributoOrdenado: nome do atributo que deve ser ordenado. (campo não obrigatório) (nome deve ser conforme json) <br>
     * ordem: define a ordenação do atributo (asc ou desc) (campo não obrigatório)<br>
     * entidadeDeExemplo: Entidade de exemplo para pesquisa<br>
-Exemplo de Json: {"entidadeDeExemplo":{"tabela":"marcas"},"titulos":["Data/Hora","Tabela","Ação","Usuário"],"atributos":["dataHora","tabela","acao","usuario.nome"]}<br>
-Exemplo do Json em Base64: eyJlbnRpZGFkZURlRXhlbXBsbyI6eyJ0YWJlbGEiOiJtYXJjYXMifSwidGl0dWxvcyI6WyJEYXRhL0hvcmEiLCJUYWJlbGEiLCJBw6fDo28iLCJVc3XDoXJpbyJdLCJhdHJpYnV0b3MiOlsiZGF0YUhvcmEiLCJ0YWJlbGEiLCJhY2FvIiwidXN1YXJpby5ub21lIl19<br>
-Exe,
+<b>Exemplo de Json:</b> {"entidadeDeExemplo":{"tabela":"marcas"},"titulos":["Data/Hora","Tabela","Ação","Usuário"],"atributos":["dataHora","tabela","acao","usuario.nome"]}<br>
+<b>Exemplo do Json em Base64:</b> eyJlbnRpZGFkZURlRXhlbXBsbyI6eyJ0YWJlbGEiOiJtYXJjYXMifSwidGl0dWxvcyI6WyJEYXRhL0hvcmEiLCJUYWJlbGEiLCJBw6fDo28iLCJVc3XDoXJpbyJdLCJhdHJpYnV0b3MiOlsiZGF0YUhvcmEiLCJ0YWJlbGEiLCJhY2FvIiwidXN1YXJpby5ub21lIl19<br>
+Exemplo de URL: ~host/app/pdf?entidade=RegistroLog&obj=eyJlbnRpZGFkZURlRXhlbXBsbyI6eyJ0YWJlbGEiOiJtYXJjYXMifSwidGl0dWxvcyI6WyJEYXRhL0hvcmEiLCJUYWJlbGEiLCJBw6fDo28iLCJVc3XDoXJpbyJdLCJhdHJpYnV0b3MiOlsiZGF0YUhvcmEiLCJ0YWJlbGEiLCJhY2FvIiwidXN1YXJpby5ub21lIl19
