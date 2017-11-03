@@ -80,4 +80,4 @@ Atributos:<br>
     * entidadeDeExemplo: Entidade de exemplo para pesquisa<br>
 <b>Exemplo de Json:</b> {"entidadeDeExemplo":{"tabela":"marcas"},"titulos":["Data/Hora","Tabela","Ação","Usuário"],"atributos":["dataHora","tabela","acao","usuario.nome"]}<br>
 <b>Exemplo do Json em Base64:</b> eyJlbnRpZGFkZURlRXhlbXBsbyI6eyJ0YWJlbGEiOiJtYXJjYXMifSwidGl0dWxvcyI6WyJEYXRhL0hvcmEiLCJUYWJlbGEiLCJBw6fDo28iLCJVc3XDoXJpbyJdLCJhdHJpYnV0b3MiOlsiZGF0YUhvcmEiLCJ0YWJlbGEiLCJhY2FvIiwidXN1YXJpby5ub21lIl19<br>
-Exemplo de URL: ~host/app/pdf?entidade=RegistroLog&obj=eyJlbnRpZGFkZURlRXhlbXBsbyI6eyJ0YWJlbGEiOiJtYXJjYXMifSwidGl0dWxvcyI6WyJEYXRhL0hvcmEiLCJUYWJlbGEiLCJBw6fDo28iLCJVc3XDoXJpbyJdLCJhdHJpYnV0b3MiOlsiZGF0YUhvcmEiLCJ0YWJlbGEiLCJhY2FvIiwidXN1YXJpby5ub21lIl19
+<b>Exemplo de URL:</b> ~host/app/pdf?entidade=RegistroLog&obj=eyJlbnRpZGFkZURlRXhlbXBsbyI6eyJ0YWJlbGEiOiJtYXJjYXMifSwidGl0dWxvcyI6WyJEYXRhL0hvcmEiLCJUYWJlbGEiLCJBw6fDo28iLCJVc3XDoXJpbyJdLCJhdHJpYnV0b3MiOlsiZGF0YUhvcmEiLCJ0YWJlbGEiLCJhY2FvIiwidXN1YXJpby5ub21lIl19
